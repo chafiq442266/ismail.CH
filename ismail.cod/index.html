@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduWiki | Encyclopédie Moderne</title>
+    <link rel="stylesheet" href="X.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header avec Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Edu<span class="highlight">Wiki</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="X2.html">Articles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section avec image et titre -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-badge">✨ Découvrez le savoir</span>
+                    <h1>Bienvenue sur <span class="gradient-text">EduWiki</span></h1>
+                    <p class="hero-subtitle">L'encyclopédie libre du savoir moderne</p>
+                    <p>Plongez dans l'univers fascinant de la <strong>technologie</strong>, de l'<strong>intelligence artificielle</strong> et de l'<strong>innovation</strong>. Des articles clairs, structurés et accessibles à tous pour comprendre le monde de demain.</p>
+                    <div class="hero-buttons">
+                        <a href="X2.html" class="btn btn-primary">Explorer les articles <i class="fas fa-arrow-right"></i></a>
+                        <a href="#intro" class="btn btn-secondary">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Technologie futuriste">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Introduction -->
+        <section id="intro" class="intro-section">
+            <div class="container">
+                <div class="intro-card">
+                    <div class="intro-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h2>La Révolution Technologique</h2>
+                    <p>La technologie évolue à une vitesse fulgurante. EduWiki a pour mission de rendre ces connaissances complexes accessibles à tous. Que vous soyez débutant ou passionné, nos articles sont conçus pour vous offrir une compréhension claire et approfondie des sujets qui façonnent notre futur.</p>
+                    <div class="intro-stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Articles</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4</span>
+                            <span class="stat-label">Thèmes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Gratuit</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>EduWiki</span>
+                </div>
+                <p>Rendre la connaissance accessible à tous, simplement et élégamment.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Liens utiles</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="X2.html">Tous les articles</a></li>
+                    <li><a href="#">À propos</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> contact@eduwiki.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Casablanca, Maroc</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EduWiki - Mini Wiki Statique. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        if (hamburger) {
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        }
+    </script>
+</body>
+</html>
